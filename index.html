@@ -1,0 +1,25 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="index.css">
+    </head>
+    <body>
+        <div class="container">
+            <div id="home">
+                <h3 class="header">HOME</h3>
+                <p id="home-score">0</p>
+                <button onclick="incrementByOneHm()" class="btn">+1</button>
+                <button onclick="incrementByTwoHm()" class="btn">+2</button>
+                <button onclick="incrementByThreeHm()" class="btn">+3</button>
+            </div>
+            <div id="guest">
+                <h3 class="header">GUEST</h3>
+                <p id="guest-score">0</p>
+                <button onclick="incrementByOneGs()" class="btn">+1</button>
+                <button onclick="incrementByTwoGs()" class="btn">+2</button>
+                <button onclick="incrementByThreeGs()" class="btn">+3</button>
+            </div>
+        </div>
+        <button onclick="resetScore()" class="reset-btn">RESET</button>
+        <script src="index.js"></script>
+    </body>
+</html>
